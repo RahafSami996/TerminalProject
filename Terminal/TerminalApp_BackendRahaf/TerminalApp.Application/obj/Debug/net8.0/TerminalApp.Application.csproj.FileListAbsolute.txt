@@ -1,0 +1,17 @@
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\bin\Debug\net8.0\TerminalApp.Application.deps.json
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\bin\Debug\net8.0\TerminalApp.Application.runtimeconfig.json
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\bin\Debug\net8.0\TerminalApp.Application.dll
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\bin\Debug\net8.0\TerminalApp.Application.pdb
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\bin\Debug\net8.0\TerminalApp.Domain.dll
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\bin\Debug\net8.0\TerminalApp.Domain.pdb
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\TerminalApp.Application.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\TerminalApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\TerminalApp.Application.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\TerminalApp.Application.AssemblyInfo.cs
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\TerminalApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\Terminal.A54F726A.Up2Date
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\TerminalApp.Application.dll
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\refint\TerminalApp.Application.dll
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\TerminalApp.Application.pdb
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\TerminalApp.Application.genruntimeconfig.cache
+C:\Users\USER\source\repos\TerminalApp\TerminalApp.Application\obj\Debug\net8.0\ref\TerminalApp.Application.dll

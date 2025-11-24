@@ -1,0 +1,11 @@
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\bin\Debug\net8.0\CRMTerminalApp.Domain.deps.json
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\bin\Debug\net8.0\CRMTerminalApp.Domain.dll
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\bin\Debug\net8.0\CRMTerminalApp.Domain.pdb
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\obj\Debug\net8.0\CRMTerminalApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\obj\Debug\net8.0\CRMTerminalApp.Domain.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\obj\Debug\net8.0\CRMTerminalApp.Domain.AssemblyInfo.cs
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\obj\Debug\net8.0\CRMTerminalApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\obj\Debug\net8.0\CRMTerminalApp.Domain.dll
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\obj\Debug\net8.0\refint\CRMTerminalApp.Domain.dll
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\obj\Debug\net8.0\CRMTerminalApp.Domain.pdb
+C:\Users\USER\source\repos\TerminalApp\CRMTerminalApp.Domain\obj\Debug\net8.0\ref\CRMTerminalApp.Domain.dll

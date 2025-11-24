@@ -1,0 +1,5 @@
+2025-11-23 17:09:10.842 +03:00 [WRN] The WebRootPath was not found: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API\wwwroot. Static files may be unavailable.
+2025-11-23 17:09:10.957 +03:00 [WRN] The WebRootPath was not found: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API\wwwroot. Static files may be unavailable.
+2025-11-23 17:09:45.346 +03:00 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2025-11-23 17:09:50.746 +03:00 [INF] Handling CreateOrderCommand for Notice tests test
+2025-11-23 17:10:08.324 +03:00 [INF] HTTP POST /api/SeriLog/CreateNotice responded 200 in 22989.8393 ms

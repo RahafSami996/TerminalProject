@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CRMTerminalApp.Application/1.0.0": {
+        "dependencies": {
+          "CRMTerminalApp.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CRMTerminalApp.Application.dll": {}
+        }
+      },
+      "CRMTerminalApp.Domain/1.0.0": {
+        "runtime": {
+          "CRMTerminalApp.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CRMTerminalApp.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CRMTerminalApp.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

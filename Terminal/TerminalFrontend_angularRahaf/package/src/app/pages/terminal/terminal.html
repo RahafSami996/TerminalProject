@@ -1,0 +1,89 @@
+
+<app-topstrip></app-topstrip>
+<div *ngIf="loading" class="overlay-spinner">
+  <div class="spinner"></div>
+  <span>Loading... ⏳</span>
+</div>
+<mat-sidenav-container class="mainWrapper blue_theme light-theme" autosize autoFocus dir="ltr">
+
+
+<div class="dashboard-wrapper">
+  
+    <h2 class="dashboard-title">Terminals Dashboard</h2>
+    <div class="search-container">
+      <input type="text"
+             placeholder="Search by Terminal ID"
+             [(ngModel)]="searchId"
+             (keyup.enter)="searchTerminal()" />
+      <button (click)="searchTerminal()">Search</button>
+      <button (click)="loadTerminals(1)">Clear</button>
+    </div>
+   
+    
+    <!-- <div *ngIf="loading" class="loading-overlay">
+      <mat-progress-spinner
+        mode="indeterminate"
+        color="primary"
+        diameter="60">
+      </mat-progress-spinner>
+      <span>Loading... ⏳</span>
+    </div> -->
+    <div *ngIf="!loading">
+    <table *ngIf="terminals.length > 0; else noData" class="dashboard-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Active</th>
+          <th>Last Transaction</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let t of terminals">
+          <td>{{ t.id }}</td>
+          <td>
+            <span [ngClass]="{'active-badge': t.isActive, 'inactive-badge': !t.isActive}">
+              {{ t.isActive ? 'Yes' : 'No' }}
+            </span>
+          </td>
+          <td>{{ t.lastTransactionDate }}</td>
+          <td>
+            <button (click)="openDetails(t)" class="view-btn">View Details</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <ng-template #noData>
+      <p class="no-data">No terminals available.</p>
+    </ng-template>
+  
+    <!-- Pagination ديناميكي -->
+    <div class="pagination" *ngIf="totalPages > 1">
+      <button [disabled]="currentPage === 1" (click)="setPage(currentPage - 1)">
+        &laquo; Prev
+      </button>
+  
+      <button *ngFor="let page of getPages()"
+          [class.active]="currentPage === page"
+          (click)="setPage(page)">
+    {{ page }}
+  </button>
+  
+      <button [disabled]="currentPage === totalPages" (click)="setPage(currentPage + 1)">
+        Next &raquo;
+      </button>
+    </div>
+  
+    <!-- Popup / Modal -->
+    <div class="modal" *ngIf="selectedTerminal">
+      <div class="modal-content">
+        <span class="close" (click)="closeDetails()">&times;</span>
+        <h3>Terminal Details</h3>
+        <p><strong>Bank:</strong> {{ selectedTerminal.bankName }}</p>
+        <p><strong>Retailer:</strong> {{ selectedTerminal.retailerName }}</p>
+        <p><strong>Level:</strong> {{ selectedTerminal.levelName }}</p>
+      </div>
+    </div>
+  </div>
+  

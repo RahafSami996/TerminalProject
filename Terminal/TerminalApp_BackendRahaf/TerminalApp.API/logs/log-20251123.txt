@@ -1,0 +1,16 @@
+2025-11-23 11:15:51.159 +03:00 [WRN] The WebRootPath was not found: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API\wwwroot. Static files may be unavailable.
+2025-11-23 11:15:51.224 +03:00 [INF] User profile is available. Using 'C:\Users\USER\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 11:15:51.270 +03:00 [WRN] The WebRootPath was not found: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API\wwwroot. Static files may be unavailable.
+2025-11-23 11:15:51.361 +03:00 [INF] Now listening on: https://localhost:7224
+2025-11-23 11:15:51.362 +03:00 [INF] Now listening on: http://localhost:5046
+2025-11-23 11:15:51.409 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 11:15:51.410 +03:00 [INF] Hosting environment: Development
+2025-11-23 11:15:51.411 +03:00 [INF] Content root path: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API
+2025-11-23 11:15:52.310 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/index.html - null null
+2025-11-23 11:15:52.450 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/index.html - 200 null text/html;charset=utf-8 144.4467ms
+2025-11-23 11:15:52.450 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2025-11-23 11:15:52.450 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 11:15:52.473 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 20.8685ms
+2025-11-23 11:15:52.495 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.7654ms
+2025-11-23 11:15:52.519 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2025-11-23 11:15:52.533 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.3085ms

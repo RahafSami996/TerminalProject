@@ -1,0 +1,66 @@
+2025-11-23 16:53:04.820 +03:00 [WRN] The WebRootPath was not found: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API\wwwroot. Static files may be unavailable.
+2025-11-23 16:53:04.872 +03:00 [INF] User profile is available. Using 'C:\Users\USER\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 16:53:04.910 +03:00 [WRN] The WebRootPath was not found: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API\wwwroot. Static files may be unavailable.
+2025-11-23 16:53:05.008 +03:00 [INF] Now listening on: https://localhost:7224
+2025-11-23 16:53:05.009 +03:00 [INF] Now listening on: http://localhost:5046
+2025-11-23 16:53:05.053 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 16:53:05.055 +03:00 [INF] Hosting environment: Development
+2025-11-23 16:53:05.056 +03:00 [INF] Content root path: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API
+2025-11-23 16:53:06.294 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/index.html - null null
+2025-11-23 16:53:06.413 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/index.html - 200 null text/html;charset=utf-8 122.1672ms
+2025-11-23 16:53:06.417 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 16:53:06.417 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2025-11-23 16:53:06.438 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 21.7428ms
+2025-11-23 16:53:06.467 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.8112ms
+2025-11-23 16:53:06.491 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2025-11-23 16:53:06.507 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.4001ms
+2025-11-23 16:53:45.564 +03:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7224/api/SeriLog/CreateNotice - null null
+2025-11-23 16:53:45.582 +03:00 [INF] CORS policy execution successful.
+2025-11-23 16:53:45.586 +03:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7224/api/SeriLog/CreateNotice - 204 null null 21.5858ms
+2025-11-23 16:53:45.587 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7224/api/SeriLog/CreateNotice - application/json 22
+2025-11-23 16:53:45.599 +03:00 [INF] CORS policy execution successful.
+2025-11-23 16:53:46.826 +03:00 [INF] Executing endpoint 'TerminalApp.API.Controllers.SeriLogController.CreateNotice (TerminalApp.API)'
+2025-11-23 16:53:46.843 +03:00 [INF] Route matched with {action = "CreateNotice", controller = "SeriLog"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateNotice(TerminalApp.Application.Command.CreateOrderCommand) on controller TerminalApp.API.Controllers.SeriLogController (TerminalApp.API).
+2025-11-23 16:53:46.847 +03:00 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2025-11-23 16:53:50.609 +03:00 [INF] Handling CreateOrderCommand for Notice sara test
+2025-11-23 16:53:50.616 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2025-11-23 16:53:50.619 +03:00 [INF] Executed action TerminalApp.API.Controllers.SeriLogController.CreateNotice (TerminalApp.API) in 3771.9706ms
+2025-11-23 16:53:50.620 +03:00 [INF] Executed endpoint 'TerminalApp.API.Controllers.SeriLogController.CreateNotice (TerminalApp.API)'
+2025-11-23 16:53:50.623 +03:00 [INF] HTTP POST /api/SeriLog/CreateNotice responded 200 in 3796.7606 ms
+2025-11-23 16:53:50.627 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7224/api/SeriLog/CreateNotice - 200 null text/plain; charset=utf-8 5040.2109ms
+2025-11-23 16:54:37.781 +03:00 [WRN] The WebRootPath was not found: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API\wwwroot. Static files may be unavailable.
+2025-11-23 16:54:37.835 +03:00 [INF] User profile is available. Using 'C:\Users\USER\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 16:54:37.877 +03:00 [WRN] The WebRootPath was not found: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API\wwwroot. Static files may be unavailable.
+2025-11-23 16:54:37.975 +03:00 [INF] Now listening on: https://localhost:7224
+2025-11-23 16:54:37.977 +03:00 [INF] Now listening on: http://localhost:5046
+2025-11-23 16:54:38.035 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 16:54:38.037 +03:00 [INF] Hosting environment: Development
+2025-11-23 16:54:38.038 +03:00 [INF] Content root path: C:\Users\USER\source\repos\TerminalApp\TerminalApp.API
+2025-11-23 16:54:40.797 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/index.html - null null
+2025-11-23 16:54:40.902 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/index.html - 200 null text/html;charset=utf-8 110.6726ms
+2025-11-23 16:54:40.905 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/_vs/browserLink - null null
+2025-11-23 16:54:40.905 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 16:54:40.924 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 18.8132ms
+2025-11-23 16:54:40.946 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/_vs/browserLink - 200 null text/javascript; charset=UTF-8 41.0492ms
+2025-11-23 16:54:40.969 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - null null
+2025-11-23 16:54:40.986 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7224/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.2842ms
+2025-11-23 16:54:54.272 +03:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7224/api/SeriLog/CreateNotice - null null
+2025-11-23 16:54:54.288 +03:00 [INF] CORS policy execution successful.
+2025-11-23 16:54:54.291 +03:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7224/api/SeriLog/CreateNotice - 204 null null 18.8119ms
+2025-11-23 16:54:54.292 +03:00 [INF] Request starting HTTP/2 POST https://localhost:7224/api/SeriLog/CreateNotice - application/json 21
+2025-11-23 16:54:54.303 +03:00 [INF] CORS policy execution successful.
+2025-11-23 16:54:54.346 +03:00 [INF] Executing endpoint 'TerminalApp.API.Controllers.SeriLogController.CreateNotice (TerminalApp.API)'
+2025-11-23 16:54:54.360 +03:00 [INF] Route matched with {action = "CreateNotice", controller = "SeriLog"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateNotice(TerminalApp.Application.Command.CreateOrderCommand) on controller TerminalApp.API.Controllers.SeriLogController (TerminalApp.API).
+2025-11-23 16:54:54.364 +03:00 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2025-11-23 16:55:10.231 +03:00 [INF] Handling CreateOrderCommand for Notice hi safaa
+2025-11-23 16:55:32.081 +03:00 [INF] Executed DbCommand (191ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 250), @p2='?' (Size = 250), @p3='?' (Size = 50), @p4='?' (Size = 50), @p5='?' (Size = 50), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Notice] ([GroupId], [MsgAr], [MsgEng], [PageName], [TitleAr], [TitleEng], [UserId])
+OUTPUT INSERTED.[Id], INSERTED.[isHide]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-11-23 16:55:45.941 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.String'.
+2025-11-23 16:55:45.946 +03:00 [INF] Executed action TerminalApp.API.Controllers.SeriLogController.CreateNotice (TerminalApp.API) in 51581.375ms
+2025-11-23 16:55:45.947 +03:00 [INF] Executed endpoint 'TerminalApp.API.Controllers.SeriLogController.CreateNotice (TerminalApp.API)'
+2025-11-23 16:55:45.950 +03:00 [INF] HTTP POST /api/SeriLog/CreateNotice responded 200 in 51603.7686 ms
+2025-11-23 16:55:45.956 +03:00 [INF] Request finished HTTP/2 POST https://localhost:7224/api/SeriLog/CreateNotice - 200 null text/plain; charset=utf-8 51663.699ms

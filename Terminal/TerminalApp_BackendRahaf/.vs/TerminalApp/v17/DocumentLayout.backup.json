@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\TerminalApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1733072C-F6FD-468F-A736-071014526679}|TerminalApp.Application\\TerminalApp.Application.csproj|c:\\users\\user\\source\\repos\\terminalapp\\terminalapp.application\\abstraction\\irepository\\iserilogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1733072C-F6FD-468F-A736-071014526679}|TerminalApp.Application\\TerminalApp.Application.csproj|solutionrelative:terminalapp.application\\abstraction\\irepository\\iserilogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16A9C3DE-411C-45AD-90B1-8E4F2BCE233C}|TerminalApp.Infrastructure\\TerminalApp.Infrastructure.csproj|c:\\users\\user\\source\\repos\\terminalapp\\terminalapp.infrastructure\\repository\\serilogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16A9C3DE-411C-45AD-90B1-8E4F2BCE233C}|TerminalApp.Infrastructure\\TerminalApp.Infrastructure.csproj|solutionrelative:terminalapp.infrastructure\\repository\\serilogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1733072C-F6FD-468F-A736-071014526679}|TerminalApp.Application\\TerminalApp.Application.csproj|c:\\users\\user\\source\\repos\\terminalapp\\terminalapp.application\\services\\createorderhandlerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1733072C-F6FD-468F-A736-071014526679}|TerminalApp.Application\\TerminalApp.Application.csproj|solutionrelative:terminalapp.application\\services\\createorderhandlerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40931EA7-7AD8-454A-AD3C-249773A0386E}|TerminalApp.API\\TerminalApp.API.csproj|c:\\users\\user\\source\\repos\\terminalapp\\terminalapp.api\\controllers\\serilogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40931EA7-7AD8-454A-AD3C-249773A0386E}|TerminalApp.API\\TerminalApp.API.csproj|solutionrelative:terminalapp.api\\controllers\\serilogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40931EA7-7AD8-454A-AD3C-249773A0386E}|TerminalApp.API\\TerminalApp.API.csproj|c:\\users\\user\\source\\repos\\terminalapp\\terminalapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{40931EA7-7AD8-454A-AD3C-249773A0386E}|TerminalApp.API\\TerminalApp.API.csproj|solutionrelative:terminalapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40931EA7-7AD8-454A-AD3C-249773A0386E}|TerminalApp.API\\TerminalApp.API.csproj|c:\\users\\user\\source\\repos\\terminalapp\\terminalapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40931EA7-7AD8-454A-AD3C-249773A0386E}|TerminalApp.API\\TerminalApp.API.csproj|solutionrelative:terminalapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "TerminalApp.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.API\\appsettings.json",
+              "RelativeToolTip": "TerminalApp.API\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T14:08:51.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SeriLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.Infrastructure\\Repository\\SeriLogRepository.cs",
+              "RelativeDocumentMoniker": "TerminalApp.Infrastructure\\Repository\\SeriLogRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.Infrastructure\\Repository\\SeriLogRepository.cs",
+              "RelativeToolTip": "TerminalApp.Infrastructure\\Repository\\SeriLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:52:40.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ISeriLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.Application\\Abstraction\\IRepository\\ISeriLogRepository.cs",
+              "RelativeDocumentMoniker": "TerminalApp.Application\\Abstraction\\IRepository\\ISeriLogRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.Application\\Abstraction\\IRepository\\ISeriLogRepository.cs",
+              "RelativeToolTip": "TerminalApp.Application\\Abstraction\\IRepository\\ISeriLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:52:34.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SeriLogController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.API\\Controllers\\SeriLogController.cs",
+              "RelativeDocumentMoniker": "TerminalApp.API\\Controllers\\SeriLogController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.API\\Controllers\\SeriLogController.cs",
+              "RelativeToolTip": "TerminalApp.API\\Controllers\\SeriLogController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:42:00.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.API\\Program.cs",
+              "RelativeDocumentMoniker": "TerminalApp.API\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.API\\Program.cs",
+              "RelativeToolTip": "TerminalApp.API\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAADwv0IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T13:40:40.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateOrderHandlerService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.Application\\Services\\CreateOrderHandlerService.cs",
+              "RelativeDocumentMoniker": "TerminalApp.Application\\Services\\CreateOrderHandlerService.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TerminalApp\\TerminalApp.Application\\Services\\CreateOrderHandlerService.cs",
+              "RelativeToolTip": "TerminalApp.Application\\Services\\CreateOrderHandlerService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T06:58:28.351Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
